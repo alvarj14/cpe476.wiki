@@ -1,9 +1,13 @@
-## We will start by using the example provided in the link provided:
+## Video link
+```
+https://youtu.be/3ZiykXCUxdA
+```
+## We will start by using the example provided in the following link:
 ```
 https://github.com/venki666/CpE476_demos/tree/master/2022/AdafruitDriver
 ```
 ## Colins test
-This test uses different components to the ones provided by the professor. 
+This test is a modified version which uses our components.
 
 ### Visual Studio and Platformio
 Create a new project from platformio in visual studio. Select the right board.
@@ -25,5 +29,13 @@ Line 134
 colin.drive(2, 0.0);
 ```
 The first value is for linear velocity and the second for angular.
-By changing those values the robot should move foward or backwards or at different angles.
+By changing those values the robot should move forward or backwards or at different angles.
+
+For example:
+```
+colin.drive(-2, 0.0);
+```
+
+This will result of a linear speed of 2 but since it has a negative sign it is moving counterclockwise.
+
  
